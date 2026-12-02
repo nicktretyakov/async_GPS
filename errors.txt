@@ -1,0 +1,4 @@
+   Compiling gps_tracker v0.1.0 (/mnt/samsung/RUST/gps_tracker)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.20s
+     Running `target/debug/gps_tracker`
+[Ошибка чтения GPS (serial)]: Не удалось открыть порт /dev/ttyUSB0: No such file or directory. Переподключение через 5 сек...
